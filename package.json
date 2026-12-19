@@ -1,0 +1,5 @@
+{
+  "name": "kp_temporal_a",
+  "private": true,
+  "dependencies": { "@xvpn/grpc-a": "1.0.0" }
+}
